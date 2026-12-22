@@ -869,4 +869,5 @@ Potential extensions include:
 
 ---
 
-*MiniRec is an educational compiler project intended to demonstrate the internal working of a compiler and the execution of a custom programming language through a bytecode-based virtual machine.*
+*MiniRec is an educational compiler project intended to demonstrate the internal working of a compiler and the execution of a custom programming language through a bytecode-based virtual machine.*#   M i n i R e c  
+ 
